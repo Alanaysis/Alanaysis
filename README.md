@@ -3,7 +3,7 @@
 
 <!-- Typing SVG -->
 <a href="https://github.com/Alanaysis">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1500&color=A8D8EA&center=true&vCenter=true&multiline=true&repeat=true&width=600&height=100&lines=FanAI+%2F+Alanaysis;Attempting+to+survive+in+this+AI+world" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1500&color=A8D8EA&center=true&vCenter=true&multiline=true&repeat=true&width=800&height=120&lines=FanAI+%2F+Alanaysis;Attempting+to+survive+in+this+AI+world" alt="Typing SVG" />
 </a>
 
 <br/>
